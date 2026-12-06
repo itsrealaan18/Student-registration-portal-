@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard | Student Management Portal</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"></head>
+<body><div id="app-header"></div><main class="section">
+<div class="page-title"><span class="eyebrow">OVERVIEW</span><h1>Student Dashboard</h1><p>Live statistics calculated from records stored in your browser.</p></div>
+<div class="stats-grid">
+<div class="stat-card"><span>👥</span><small>Total Students</small><strong id="totalStudents">0</strong></div>
+<div class="stat-card"><span>🏫</span><small>Departments</small><strong id="totalDepartments">0</strong></div>
+<div class="stat-card"><span>♂️</span><small>Male Students</small><strong id="maleStudents">0</strong></div>
+<div class="stat-card"><span>♀️</span><small>Female Students</small><strong id="femaleStudents">0</strong></div>
+</div>
+<div class="dashboard-grid">
+<section class="panel"><div class="panel-head"><h2>Department-wise Count</h2></div><div id="departmentStats"></div></section>
+<section class="panel"><div class="panel-head"><h2>Recently Registered</h2><a href="students.html">View all →</a></div><div id="recentStudents"></div></section>
+</div>
+<div class="quick-actions"><a class="btn primary" href="register.html">+ Register Student</a><a class="btn secondary" href="students.html">Manage Students</a></div>
+</main><div id="app-footer"></div><script src="js/main.js"></script><script src="js/dashboard.js"></script></body></html>

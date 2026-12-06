@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Student Management Portal</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"></head>
+<body><div id="app-header"></div><main class="section narrow"><div class="page-title"><span class="eyebrow">GET IN TOUCH</span><h1>Contact Us</h1><p>Contact the fictional Horizon Institute of Technology for demonstration purposes.</p></div>
+<div class="contact-grid"><div class="contact-details">
+<div class="contact-item"><span>📍</span><div><b>Address</b><p>Horizon Campus, Knowledge Road, Ahmedabad, Gujarat, India</p></div></div>
+<div class="contact-item"><span>✉️</span><div><b>Email</b><p>info@horizon.example</p></div></div>
+<div class="contact-item"><span>📞</span><div><b>Phone</b><p>+91 79 4000 1234</p></div></div>
+<div class="contact-item"><span>🕘</span><div><b>Working Hours</b><p>Monday–Friday, 9:00 AM–5:00 PM</p></div></div>
+</div>
+<form id="contactForm" class="form-card"><h2>Send a Message</h2>
+<label>Name<input id="contactName" required><span class="error" id="contactNameError"></span></label>
+<label>Email<input id="contactEmail" type="email" required><span class="error" id="contactEmailError"></span></label>
+<label>Subject<input id="contactSubject" required><span class="error" id="contactSubjectError"></span></label>
+<label>Message<textarea id="contactMessage" rows="6" required></textarea><span class="error" id="contactMessageError"></span></label>
+<button class="btn primary" type="submit">Submit Message</button><div id="contactSuccess" class="message"></div></form></div>
+</main><div id="app-footer"></div><script src="js/main.js"></script><script src="js/contact.js"></script></body></html>

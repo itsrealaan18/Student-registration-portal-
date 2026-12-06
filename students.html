@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manage Students | Student Management Portal</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"></head>
+<body><div id="app-header"></div><main class="section">
+<div class="page-title"><span class="eyebrow">RECORDS</span><h1>Manage Students</h1><p>View, edit, search, filter and delete registered students.</p></div>
+<section class="filter-panel">
+<div class="filter-grid"><label>Search<input id="searchInput" placeholder="Name or Student ID"></label>
+<label>Department<select id="departmentFilter"><option value="">All departments</option><option>Computer Science</option><option>Information Science</option><option>Electronics</option><option>Mechanical</option><option>Civil</option></select></label>
+<label>Year<select id="yearFilter"><option value="">All years</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+<label>Sort by<select id="sortFilter"><option value="">Default</option><option value="name">Name A–Z</option><option value="date">Registration Date</option></select></label>
+<button class="btn secondary filter-clear" id="clearFilters">Clear Filters</button></div>
+</section>
+<div class="table-head"><strong id="matchCount">0 records</strong><a class="btn primary small" href="register.html">+ Register Student</a></div>
+<div class="table-wrap"><table><thead><tr><th>Student ID</th><th>Name</th><th>Email</th><th>Department</th><th>Year</th><th>Actions</th></tr></thead><tbody id="studentTable"></tbody></table></div>
+<div id="emptyState" class="empty hidden"><div>📭</div><h2>No records found</h2><p>Try changing your search or filters, or register a new student.</p></div>
+</main>
+<div id="studentModal" class="modal hidden"><div class="modal-card"><button class="modal-close" id="closeModal">×</button><div id="modalContent"></div></div></div>
+<div id="app-footer"></div><script src="js/main.js"></script><script src="js/storage.js"></script><script src="js/students.js"></script></body></html>
